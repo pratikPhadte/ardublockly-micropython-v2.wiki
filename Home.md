@@ -20,7 +20,7 @@ This block of code pushes whatever is written in the variable
 ARD_DIGITALWRITE to the actual block on the html page.
 
 b. Go to en.js in below directory
-ardublockly-micropython PMU MOD\ardublockly-micropython-master\blockly\msg\js
+ardublockly-micropython-master\blockly\msg\js
 Here you will all the string variables which contain the messages displayed on the blocks 
 for example Blockly.Msg.ARD_DIGITALWRITE = "set digitial pin#";
 
